@@ -1062,6 +1062,25 @@ Coding
 
 </details>
 
+## [claude-node](https://github.com/claw-army/claude-node)
+Python subprocess bridge for Claude Code CLI
+<details>
+
+![Image](https://raw.githubusercontent.com/claw-army/claude-node/main/logo.png)
+
+### Category
+Coding
+
+### Description
+- A Python library that gives Python code direct access to Claude Code native capabilities via stream-json.
+- Provides explicit session lifecycle and process-level control for embedding Claude Code into Python systems.
+- Not another agent framework — a thin runtime layer for controlling the real local Claude Code process.
+
+### Links
+- [GitHub](https://github.com/claw-army/claude-node)
+
+</details>
+
 ## [CrewAI](https://github.com/joaomdmoura/crewai)
 Framework for orchestrating role-playing agents
 <details>
